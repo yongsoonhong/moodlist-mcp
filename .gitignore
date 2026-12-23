@@ -1,0 +1,6 @@
+node_modules/
+*.log
+.env*
+client_secret*.json
+token.json
+.moodlist/
